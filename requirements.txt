@@ -1,0 +1,7 @@
+internetarchive
+PyMuPDF
+openai
+rarfile
+requests
+Pillow
+urllib3
